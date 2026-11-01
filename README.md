@@ -1,4 +1,4 @@
-# Steam (steam)
+# Steam
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,390 +66,147 @@
 
 Steam is Valve's PC gaming platform and digital distribution storefront. Valve exposes the Steamworks Web API at https://api.steampowered.com/ — a constellation of HTTP interfaces for games, players, friends, achievements, items, the economy, leaderboards, remote storage, and the Steam Workshop. A subset of read-only interfaces are public (with a Steam Web API key); the full Steamworks set requires a publisher account and partner-restricted methods. There is no per-call fee for the Steamworks Web API itself; Valve monetizes through a $100 Steam Direct submission fee per product and a revenue share on store sales.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/steam/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/steam/refs/heads/main/apis.yml)
+**Areas:** Gaming · Valve · Distribution · Steamworks · Marketplace · Web API · Steam · Video Games
 
-## Tags
+## Steam on APIs.io
 
-- Gaming
-- Valve
-- Distribution
-- Steamworks
-- Marketplace
-- Web API
+Everything profiled for Steam is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/steam/](https://apis.io/providers/steam/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (25)
 
-- **Created:** 2026-05-08
-- **Modified:** 2026-05-08
+- [ISteamNews](https://apis.io/apis/steam/steam-news-api/) — ISteamNews exposes per-game news feeds via GetNewsForApp. Path pattern http://api.steampowered.com/ISteamNews/<method>/v<version>/.
+- [ISteamUserStats](https://apis.io/apis/steam/steam-user-stats-api/) — ISteamUserStats provides global achievement percentages, schema for game stats and achievements, and per-user achievement / stats retrieval…
+- [ISteamUser](https://apis.io/apis/steam/steam-user-api/) — ISteamUser exposes player profile, friend list, and ban-status endpoints (GetPlayerSummaries, GetFriendList, GetPlayerBans, ResolveVanityURL).
+- [ISteamUserAuth](https://apis.io/apis/steam/steam-user-auth-api/) — ISteamUserAuth issues and validates Steam session tickets (AuthenticateUserTicket, AuthenticateUser) used by partner servers to verify a connecting player's…
+- [ISteamApps](https://apis.io/apis/steam/steam-apps-api/) — ISteamApps exposes catalog and server queries (GetAppList, GetServersAtAddress, UpToDateCheck) used to enumerate Steam applications and validate version state.
+- [ISteamCommunity](https://apis.io/apis/steam/steam-community-api/) — ISteamCommunity provides restricted access to Steam Community features (e.g., ReportAbuse) for trusted partners.
+- [ISteamEconomy](https://apis.io/apis/steam/steam-economy-api/) — ISteamEconomy is a secondary economy-system interface (GetAssetClassInfo, GetAssetPrices, FinalizeAssetTransaction) used to look up asset metadata and…
+- [IGameInventory](https://apis.io/apis/steam/steam-game-inventory-api/) — IGameInventory is the primary inventory-economy interface used by partner servers to manipulate item ownership (AddItem, ConsumeItem, GetUserInventory,…
+- [IInventoryService](https://apis.io/apis/steam/steam-inventory-service-api/) — IInventoryService is the modern Steam Inventory Service interface used to add/remove/exchange items, manage definitions, and query inventories at scale.
+- [ISteamGameServer](https://apis.io/apis/steam/steam-game-server-api/) — ISteamGameServer issues and manages persistent Game Server Login Tokens (GSLTs) used by dedicated game servers to authenticate to Steam.
+- [ISteamRemoteStorage](https://apis.io/apis/steam/steam-remote-storage-api/) — ISteamRemoteStorage exposes Steam Cloud and UGC (user-generated content) storage endpoints — fetching files, retrieving UGC details, and listing published…
+- [ISteamLeaderboards](https://apis.io/apis/steam/steam-leaderboards-api/) — ISteamLeaderboards manages per-app leaderboards — creation, score upload/reset, and entry retrieval.
+- [IPlayerService](https://apis.io/apis/steam/steam-player-service-api/) — IPlayerService exposes player-centric endpoints (GetOwnedGames, GetRecentlyPlayedGames, GetSteamLevel, GetBadges, IsPlayingSharedGame).
+- [IGameNotificationsService](https://apis.io/apis/steam/steam-game-notifications-api/) — IGameNotificationsService delivers turn-based and prompt-style in-game notifications to players (UpdateNotificationSettings, UserCreateSession).
+- [ISteamWebAPIUtil](https://apis.io/apis/steam/steam-webapi-util-api/) — ISteamWebAPIUtil provides helper endpoints — GetServerInfo (Steam server time/version) and GetSupportedAPIList (interfaces and methods callable by the API key).
+- [IPublishedFileService](https://apis.io/apis/steam/steam-publishedfile-api/) — IPublishedFileService manages Steam Workshop / UGC published files — query, vote, change visibility, manage tags and previews.
+- [IBroadcastService](https://apis.io/apis/steam/steam-broadcast-api/) — IBroadcastService exposes Steam game-broadcast metadata and stream-discovery endpoints used for in-app broadcast lookups.
+- [Steam Store API](https://apis.io/apis/steam/steam-storefront-api/) — An unofficial-but-widely-used set of storefront endpoints (https://store.steampowered.com/api/) returns app details, package details, currency conversion,…
+- [ISteamCheckout](https://apis.io/apis/steam/steam-checkout-api/) — ISteamCheckout is the partner-only interface used to initiate, authorize, and finalize in-game microtransaction purchases through Steam Checkout.
+- [ISteamMicroTxn](https://apis.io/apis/steam/steam-microtxn-api/) — ISteamMicroTxn / ISteamMicroTxnSandbox handle the full microtransaction lifecycle — InitTxn, FinalizeTxn, GetReport, RefundTxn, QueryTxn — used by F2P and…
+- [ISteamDeepLinkService](https://apis.io/apis/steam/steam-deeplinkservice-api/) — ISteamDeepLinkService creates and resolves time-limited deep links into the Steam client and store, useful for marketing campaigns and partner referrals.
+- [Steam IPlayerService API](https://apis.io/apis/steam/steam-iplayerservice-api/) — The IPlayerService API from Steam — 3 operation(s) for iplayerservice.
+- [Steam ISteamNews API](https://apis.io/apis/steam/steam-isteamnews-api/) — The ISteamNews API from Steam — 1 operation(s) for isteamnews.
+- [Steam ISteamUser API](https://apis.io/apis/steam/steam-isteamuser-api/) — The ISteamUser API from Steam — 4 operation(s) for isteamuser.
+- [Steam ISteamUserStats API](https://apis.io/apis/steam/steam-isteamuserstats-api/) — The ISteamUserStats API from Steam — 3 operation(s) for isteamuserstats.
 
-## APIs
+### Published properties
 
-### ISteamNews
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-ISteamNews exposes per-game news feeds via GetNewsForApp. Path pattern http://api.steampowered.com/ISteamNews/<method>/v<version>/.
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- News
-- Feeds
-- Public
+- [Steam Agentic Access](https://apis.io/agentic-access/steam/steam-agentic-access/)
 
-#### Properties
+#### Collections (5)
 
-- [Documentation](https://steamcommunity.com/dev)
-- [API Reference](https://partner.steamgames.com/doc/webapi)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Postman and Open Collection request collections.
 
-### ISteamUserStats
+- [Steamworks Web API](https://apis.io/collections/steam/open-steam/)
+- [Steamworks Web IPlayerService API](https://apis.io/collections/steam/open-steam-iplayerservice-api/)
+- [Steamworks Web IPlayerService ISteamNews API](https://apis.io/collections/steam/open-steam-isteamnews-api/)
+- [Steamworks Web IPlayerService ISteamUser API](https://apis.io/collections/steam/open-steam-isteamuser-api/)
+- [Steamworks Web IPlayerService ISteamUserStats API](https://apis.io/collections/steam/open-steam-isteamuserstats-api/)
 
-ISteamUserStats provides global achievement percentages, schema for game stats and achievements, and per-user achievement / stats retrieval (GetGlobalAchievementPercentagesForApp, GetSchemaForGame, GetUserStatsForGame, GetPlayerAchievements, etc.).
+#### Security (2)
 
-#### Tags
+Authentication, trust centre, and vulnerability disclosure.
 
-- Stats
-- Achievements
-- Global Stats
-- Schema
+- [Steam Authentication](https://apis.io/security/steam/steam-authentication/)
+- [Steam Domain Security](https://apis.io/security/steam/steam-domain-security/)
 
-#### Properties
+#### Plans and pricing (1)
 
-- [API Reference](https://partner.steamgames.com/doc/webapi/ISteamUserStats)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Published plans, tiers and prices.
 
-### ISteamUser
+- [Steam Plans Pricing](https://apis.io/plans/steam/steam-plans-pricing/)
 
-ISteamUser exposes player profile, friend list, and ban-status endpoints (GetPlayerSummaries, GetFriendList, GetPlayerBans, ResolveVanityURL).
+#### Rate limits (1)
 
-#### Tags
+Published request limits.
 
-- Users
-- Profiles
-- Friends
-- Bans
+- [Steam Rate Limits](https://apis.io/rate-limits/steam/steam-rate-limits/)
 
-#### Properties
+#### FinOps (1)
 
-- [API Reference](https://partner.steamgames.com/doc/webapi/ISteamUser)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+What the API costs to run, by operation.
 
-### ISteamUserAuth
+- [Steam Finops](https://apis.io/finops/steam/steam-finops/)
 
-ISteamUserAuth issues and validates Steam session tickets (AuthenticateUserTicket, AuthenticateUser) used by partner servers to verify a connecting player's Steam identity.
+## Where to find this API
 
-#### Tags
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- Authentication
-- Sessions
-- Tickets
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/ISteamUserAuth)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### ISteamApps
-
-ISteamApps exposes catalog and server queries (GetAppList, GetServersAtAddress, UpToDateCheck) used to enumerate Steam applications and validate version state.
-
-#### Tags
-
-- Apps
-- Catalog
-- Servers
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/ISteamApps)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### ISteamCommunity
-
-ISteamCommunity provides restricted access to Steam Community features (e.g., ReportAbuse) for trusted partners.
-
-#### Tags
-
-- Community
-- Reports
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/ISteamCommunity)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### ISteamEconomy
-
-ISteamEconomy is a secondary economy-system interface (GetAssetClassInfo, GetAssetPrices, FinalizeAssetTransaction) used to look up asset metadata and pricing for in-game items.
-
-#### Tags
-
-- Economy
-- Trades
-- Asset Class
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/ISteamEconomy)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### IGameInventory
-
-IGameInventory is the primary inventory-economy interface used by partner servers to manipulate item ownership (AddItem, ConsumeItem, GetUserInventory, GetItemDefArchive).
-
-#### Tags
-
-- Inventory
-- Items
-- Economy
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/IGameInventory)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### IInventoryService
-
-IInventoryService is the modern Steam Inventory Service interface used to add/remove/exchange items, manage definitions, and query inventories at scale.
-
-#### Tags
-
-- Inventory
-- Items
-- Service
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/IInventoryService)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### ISteamGameServer
-
-ISteamGameServer issues and manages persistent Game Server Login Tokens (GSLTs) used by dedicated game servers to authenticate to Steam.
-
-#### Tags
-
-- Game Servers
-- Sessions
-- Login Tokens
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/ISteamGameServer)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### ISteamRemoteStorage
-
-ISteamRemoteStorage exposes Steam Cloud and UGC (user-generated content) storage endpoints — fetching files, retrieving UGC details, and listing published files.
-
-#### Tags
-
-- Remote Storage
-- Cloud Saves
-- UGC
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/ISteamRemoteStorage)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### ISteamLeaderboards
-
-ISteamLeaderboards manages per-app leaderboards — creation, score upload/reset, and entry retrieval.
-
-#### Tags
-
-- Leaderboards
-- Scores
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/ISteamLeaderboards)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### IPlayerService
-
-IPlayerService exposes player-centric endpoints (GetOwnedGames, GetRecentlyPlayedGames, GetSteamLevel, GetBadges, IsPlayingSharedGame).
-
-#### Tags
-
-- Players
-- Owned Games
-- Recently Played
-- Badges
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/IPlayerService)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### IGameNotificationsService
-
-IGameNotificationsService delivers turn-based and prompt-style in-game notifications to players (UpdateNotificationSettings, UserCreateSession).
-
-#### Tags
-
-- Notifications
-- In-Game
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/IGameNotificationsService)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### ISteamWebAPIUtil
-
-ISteamWebAPIUtil provides helper endpoints — GetServerInfo (Steam server time/version) and GetSupportedAPIList (interfaces and methods callable by the API key).
-
-#### Tags
-
-- Utility
-- Server Info
-- Schema
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/ISteamWebAPIUtil)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### IPublishedFileService
-
-IPublishedFileService manages Steam Workshop / UGC published files — query, vote, change visibility, manage tags and previews.
-
-#### Tags
-
-- Workshop
-- UGC
-- Published Files
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/IPublishedFileService)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### IBroadcastService
-
-IBroadcastService exposes Steam game-broadcast metadata and stream-discovery endpoints used for in-app broadcast lookups.
-
-#### Tags
-
-- Broadcast
-- Streaming
-- Game Live
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/IBroadcastService)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Steam Store API
-
-An unofficial-but-widely-used set of storefront endpoints (https://store.steampowered.com/api/) returns app details, package details, currency conversion, and feature lists. Used by community sites and third-party catalogs.
-
-#### Tags
-
-- Store
-- Pricing
-- App Details
-
-#### Properties
-
-- [API Reference](https://store.steampowered.com/api/appdetails)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### ISteamCheckout
-
-ISteamCheckout is the partner-only interface used to initiate, authorize, and finalize in-game microtransaction purchases through Steam Checkout.
-
-#### Tags
-
-- Checkout
-- In-Game Purchases
-- Microtransactions
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/ISteamCheckout)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### ISteamMicroTxn
-
-ISteamMicroTxn / ISteamMicroTxnSandbox handle the full microtransaction lifecycle — InitTxn, FinalizeTxn, GetReport, RefundTxn, QueryTxn — used by F2P and live-service titles.
-
-#### Tags
-
-- Microtransactions
-- Payments
-- Refunds
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/ISteamMicroTxn)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### ISteamDeepLinkService
-
-ISteamDeepLinkService creates and resolves time-limited deep links into the Steam client and store, useful for marketing campaigns and partner referrals.
-
-#### Tags
-
-- Deep Links
-- Marketing
-
-#### Properties
-
-- [API Reference](https://partner.steamgames.com/doc/webapi/ISteamDeepLinkService)
-- [Postman Collection](collections/steam.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/steam.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [GitHub Organization](https://github.com/valvesoftware)
-- [LinkedIn](https://www.linkedin.com/company/valvesoftware)
 - [Website](https://store.steampowered.com/)
 - [Documentation](https://partner.steamgames.com/doc/home)
-- [API Reference](https://partner.steamgames.com/doc/webapi)
-- [Public  Web  A P I  Docs](https://steamcommunity.com/dev)
-- [Getting Started](https://partner.steamgames.com/doc/gettingstarted)
-- [A P I  Key  Registration](https://steamcommunity.com/dev/apikey)
-- [Steam  Direct](https://partner.steamgames.com/steamdirect)
-- [Steamworks  S D K](https://partner.steamgames.com/doc/sdk)
-- [Steam  Workshop  Docs](https://partner.steamgames.com/doc/features/workshop)
-- [Sign Up](https://partner.steamgames.com/)
-- [Login](https://store.steampowered.com/login/)
-- [Status Page](https://steamstat.us/)
-- [Status ( Official)](https://store.steampowered.com/stats/)
-- [Steam  Store](https://store.steampowered.com/)
-- [Steam  Community](https://steamcommunity.com/)
-- [Steamworks  Discord](https://discord.gg/steamworks)
-- [Steamworks  Documentation](https://partner.steamgames.com/doc)
-- [Privacy Policy](https://store.steampowered.com/privacy_agreement/)
-- [Subscriber  Agreement](https://store.steampowered.com/subscriber_agreement/)
-- [Steam  Web  A P I  Terms of  Use](https://steamcommunity.com/dev/apiterms)
-- [Steamworks  Forum](https://steamcommunity.com/groups/steamworks)
-- [Plans](plans/steam-plans-pricing.yml)
-- [Rate Limits](rate-limits/steam-rate-limits.yml)
-- [Fin Ops](finops/steam-finops.yml)
+- [Getting started](https://partner.steamgames.com/doc/gettingstarted)
+- [API reference](https://partner.steamgames.com/doc/webapi)
+- [Blog](https://store.steampowered.com/feeds/news.xml)
+- [Privacy policy](https://store.steampowered.com/privacy_agreement/)
+- [GitHub](https://github.com/valvesoftware)
+- [Status](https://steamstat.us/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 32.8** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 43.5 |
+| Contract governance | 0.0 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 25.0 |
+
+**Agent readiness 20.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | na |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/steam/](https://apis.io/providers/steam/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Steam: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/steam/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
