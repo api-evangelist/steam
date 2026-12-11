@@ -120,6 +120,21 @@ Postman and Open Collection request collections.
 - [Steamworks Web IPlayerService ISteamUser API](https://apis.io/collections/steam/open-steam-isteamuser-api/)
 - [Steamworks Web IPlayerService ISteamUserStats API](https://apis.io/collections/steam/open-steam-isteamuserstats-api/)
 
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Steam Iplayerservice Api Phrasing Overlay](https://apis.io/overlays/steam/steam-iplayerservice-api-phrasing-overlay/)
+- [Steam Isteamnews Api Phrasing Overlay](https://apis.io/overlays/steam/steam-isteamnews-api-phrasing-overlay/)
+- [Steam Isteamuser Api Phrasing Overlay](https://apis.io/overlays/steam/steam-isteamuser-api-phrasing-overlay/)
+- [Steam Isteamuserstats Api Phrasing Overlay](https://apis.io/overlays/steam/steam-isteamuserstats-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Steam API Rules](https://apis.io/rules/steam/steam-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -160,18 +175,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 32.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 35.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 48.2 |
-| Contract quality | 43.5 |
-| Contract governance | 0.0 |
-| Operational transparency | 26.3 |
+| Contract quality | 49.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 42.9 |
-| Access clarity | 25.0 |
+| Access clarity | 29.8 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 22.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -194,8 +209,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 9.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/steam/](https://apis.io/providers/steam/).
 
