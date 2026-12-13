@@ -168,6 +168,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://partner.steamgames.com/doc/home)
 - [Getting started](https://partner.steamgames.com/doc/gettingstarted)
 - [API reference](https://partner.steamgames.com/doc/webapi)
+- [Support](https://help.steampowered.com/en/)
 - [Blog](https://store.steampowered.com/feeds/news.xml)
 - [Privacy policy](https://store.steampowered.com/privacy_agreement/)
 - [GitHub](https://github.com/valvesoftware)
